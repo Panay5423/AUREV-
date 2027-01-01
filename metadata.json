@@ -1,0 +1,6 @@
+{
+  "name": "AUREVÉ",
+  "description": "Timeless architectural tailoring, supple Italian leather goods, and artisanal fragrances crafted in Paris.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
